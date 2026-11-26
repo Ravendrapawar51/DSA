@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Java: Run with Input",
+            "type": "shell",
+            "command": "javac \"${file}\"; if ($LASTEXITCODE -eq 0) { Get-Content input.txt | java Demo | Set-Content output.txt }",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
